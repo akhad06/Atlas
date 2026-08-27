@@ -7,7 +7,7 @@ class ToolRouter:
 
     def __init__(self):
         self.tools = {
-            "linux": LinuxAgent,
+            "linux": LinuxAgent(),   # было: LinuxAgent (класс, не экземпляр) — баг
             "files": FilesAgent(),
         }
 
